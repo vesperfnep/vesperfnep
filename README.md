@@ -47,11 +47,4 @@ One Discord bot, three systems: an economy with daily coins, a shop, and an inve
 
 <div align="center">
 
-### GitHub
 
-<img height="165" alt="GitHub stats for vesperfnep" src="https://github-readme-stats.vercel.app/api?username=vesperfnep&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" />
-<img height="165" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vesperfnep&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
-
-If something here looks interesting, the repos are open.
-
-</div>
