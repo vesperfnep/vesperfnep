@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="space" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#240846"/>
+      <stop offset="48%" stop-color="#8a1468"/>
+      <stop offset="100%" stop-color="#0b3c78"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="35%" stop-color="#bff7ff"/>
+      <stop offset="100%" stop-color="#6d4bff"/>
+    </radialGradient>
+    <pattern id="stars" width="90" height="90" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="18" r="1.2" fill="#fff"/>
+      <circle cx="58" cy="42" r="1" fill="#ffe14a"/>
+      <circle cx="30" cy="70" r="0.8" fill="#fff"/>
+      <circle cx="74" cy="16" r="0.7" fill="#ffd0f4"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#space)"/>
+  <rect width="1600" height="1000" fill="url(#stars)"/>
+  <circle cx="1180" cy="260" r="110" fill="url(#orb)"/>
+  <ellipse cx="1180" cy="270" rx="210" ry="34" fill="none" stroke="#ffe14a" stroke-width="8" transform="rotate(-18 1180 270)"/>
+  <ellipse cx="1180" cy="270" rx="210" ry="34" fill="none" stroke="#ff4fd8" stroke-width="3" transform="rotate(-18 1180 270)"/>
+  <g fill="#ff4fd8">
+    <g transform="translate(150 150)">
+      <rect x="8" y="0" width="16" height="8"/>
+      <rect x="40" y="0" width="16" height="8"/>
+      <rect x="0" y="8" width="64" height="8"/>
+      <rect x="0" y="16" width="64" height="8"/>
+      <rect x="8" y="24" width="48" height="8"/>
+      <rect x="16" y="32" width="32" height="8"/>
+      <rect x="24" y="40" width="16" height="8"/>
+    </g>
+    <g transform="translate(250 210)" fill="#ffe14a">
+      <rect x="6" y="0" width="12" height="6"/>
+      <rect x="30" y="0" width="12" height="6"/>
+      <rect x="0" y="6" width="48" height="6"/>
+      <rect x="0" y="12" width="48" height="6"/>
+      <rect x="6" y="18" width="36" height="6"/>
+      <rect x="12" y="24" width="24" height="6"/>
+      <rect x="18" y="30" width="12" height="6"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#7cf7ff" stroke-width="1.4" opacity="0.55">
+    <path d="M800 520 L40 1000"/>
+    <path d="M800 520 L240 1000"/>
+    <path d="M800 520 L460 1000"/>
+    <path d="M800 520 L700 1000"/>
+    <path d="M800 520 L940 1000"/>
+    <path d="M800 520 L1180 1000"/>
+    <path d="M800 520 L1420 1000"/>
+    <path d="M800 520 L1600 940"/>
+    <path d="M120 760 H1480"/>
+    <path d="M220 840 H1380"/>
+    <path d="M340 920 H1260"/>
+  </g>
+</svg>

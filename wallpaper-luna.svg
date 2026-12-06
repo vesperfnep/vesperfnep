@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1767c8"/>
+      <stop offset="42%" stop-color="#5eb0f2"/>
+      <stop offset="100%" stop-color="#dff4ff"/>
+    </linearGradient>
+    <linearGradient id="near" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8ed14a"/>
+      <stop offset="100%" stop-color="#3d7a28"/>
+    </linearGradient>
+    <filter id="cloud" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <circle cx="1240" cy="150" r="54" fill="#fff1b0"/>
+  <circle cx="1240" cy="150" r="34" fill="#ffe56a"/>
+  <g fill="#fff" filter="url(#cloud)">
+    <ellipse cx="260" cy="190" rx="150" ry="38"/>
+    <ellipse cx="360" cy="176" rx="90" ry="32"/>
+    <ellipse cx="980" cy="150" rx="120" ry="30"/>
+    <ellipse cx="760" cy="230" rx="80" ry="22"/>
+  </g>
+  <path fill="#b7e07a" d="M0 640C220 560 360 720 620 650c220-60 360 80 560 10 180-60 280 40 420-20v360H0Z"/>
+  <path fill="#7ec24a" d="M0 760C260 660 460 860 760 760c280-90 420 90 640 10 80-30 140 10 200-10v240H0Z"/>
+  <path fill="url(#near)" d="M0 880C320 800 520 980 900 880c300-80 420 70 700-10v130H0Z"/>
+  <g>
+    <rect x="214" y="690" width="16" height="78" fill="#6a4324"/>
+    <ellipse cx="222" cy="668" rx="46" ry="34" fill="#2f7a32"/>
+    <ellipse cx="196" cy="688" rx="32" ry="24" fill="#3d9442"/>
+    <ellipse cx="250" cy="692" rx="28" ry="22" fill="#24662c"/>
+  </g>
+</svg>
